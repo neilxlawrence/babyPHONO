@@ -8,7 +8,7 @@ title-block-style: none
 ---
 
 ::: {style="text-align: center;"}
-![](images/babyPHONO_logo_white.png){width="160px"}
+![](images/babyPHONO_logo_white.png){width="240px"}
 
 Welcome to the babyPHONO research study website.
 

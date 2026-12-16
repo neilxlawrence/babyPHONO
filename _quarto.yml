@@ -40,6 +40,8 @@ website:
             href: nipe-questionnaire.qmd
       - href: translations.qmd
         text: Translations
+      - href: contact-us.qmd
+        text: "Contact us"
     logo: images/babyphono_logo_purple.png
     
 format:
